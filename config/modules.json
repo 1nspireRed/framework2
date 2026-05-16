@@ -1,0 +1,5 @@
+[
+   {"name": "Module1", "path": "./module1.js"},
+   {"name": "Module2", "path": "./module2.js"},
+   {"name": "Module3", "path": "./module3.js"}
+]
